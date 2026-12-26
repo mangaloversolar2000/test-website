@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <!-- Viewport settings for responsive behavior across mobile, tablet, and desktop -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ashley Rivera — Creative Developer & Designer</title>
+
+  <!-- Load Inter font from Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Configure Tailwind font family and subtle custom utilities -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-brand-600 selection:text-white">
+
+  <!-- Sticky Navigation Bar -->
+  <header class="sticky top-0 z-40 w-full bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Brand / Logo -->
+        <a href="#top" class="flex items-center gap-2.5 text-lg font-bold tracking-tight text-slate-900 rounded-xl p-1.5 focus:outline-none focus:ring-2 focus:ring-brand-500">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-brand-600 text-white text-sm font-extrabold shadow-sm">
+            AR
+          </span>
+          <span>Ashley Rivera</span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-2">
+          <a href="#about" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors">
+            About
+          </a>
+          <a href="#projects" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors">
+            Projects
+          </a>
+          <a href="#contact" class="px-3.5 py-2 rounded-xl text-sm font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors">
+            Contact
+          </a>
+          <a href="#contact" class="ml-2 px-4 py-2 rounded-xl text-sm font-semibold bg-brand-600 text-white hover:bg-brand-700 transition-colors shadow-sm">
+            Let’s Talk
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+          class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition-colors focus:outline-none focus:ring-2 focus:ring-brand-500"
+        >
+          <!-- Hamburger Icon -->
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <!-- Close Icon -->
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 bg-white">
+      <div class="px-4 py-3 space-y-1">
+        <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">
+          About Me
+        </a>
+        <a href="#projects" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">
+          Featured Projects
+        </a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100 hover:text-slate-900">
+          Contact
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden pt-14 pb-20 sm:pt-20 sm:pb-28 lg:pt-24 lg:pb-32">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 border border-brand-100 text-brand-700 text-xs sm:text-sm font-semibold mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-600"></span>
+            Available for new projects &amp; collaborations
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight">
+            Building calm, thoughtful digital experiences for the web.
+          </h1>
+
+          <p class="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            Hi, I’m Ashley —a front-end developer and UI designer focused on clean architecture, fast performance, and intuitive interfaces that feel effortless on every screen.
+          </p>
+
+          <!-- Primary & Secondary CTA Buttons -->
+          <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
+            <a
+              href="#projects"
+              class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-brand-600 text-white font-semibold text-sm sm:text-base hover:bg-brand-700 transition-all shadow-sm hover:shadow"
+            >
+              <span>View Featured Work</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-white text-slate-800 border border-slate-200 font-semibold text-sm sm:text-base hover:bg-slate-100 transition-colors"
+            >
+              Get in Touch
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="py-16 sm:py-24 bg-white border-y border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Portrait / Visual Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 shadow-sm">
+              <img
+                src="https://placehold.co/800x600/4f46e5/ffffff?text=Ashley+Rivera%0AFront-End+%26+UI"
+                alt="Portrait card for Ashley Rivera, Front-End Developer and UI Designer"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x600/334155/f8fafc?text=Portfolio+Preview';"
+                class="w-full h-auto object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- About Copy & Highlights -->
+          <div class="lg:col-span-7">
+            <p class="text-sm font-semibold uppercase tracking-wider text-brand-600">
+              About Me
+            </p>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+              Turning complex ideas into simple, reliable interfaces.
+            </h2>
+            <p class="mt-4 text-slate-600 text-base sm:text-lg leading-relaxed">
+              Over the past six years, I’ve partnered with startups, studios, and independent creators to craft responsive websites, design systems, and interactive tools. I care deeply about clear typography, accessible controls, and code that’s easy to maintain.
+            </p>
+
+            <!-- Quick Highlights Grid -->
+            <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <div class="text-sm font-semibold text-slate-900">Responsive Craft</div>
+                <p class="mt-1 text-sm text-slate-600">
+                  Layouts designed from mobile-first foundations so every view feels intentional.
+                </p>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <div class="text-sm font-semibold text-slate-900">Clean Front-End Code</div>
+                <p class="mt-1 text-sm text-slate-600">
+                  Semantic HTML, modern CSS, and predictable JavaScript without bloat.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <p class="text-sm font-semibold uppercase tracking-wider text-brand-600">
+            Featured Projects
+          </p>
+          <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+            Selected work &amp; experiments
+          </h2>
+          <p class="mt-3 text-slate-600 text-base sm:text-lg">
+            A few recent projects highlighting design clarity, interactive workflows, and responsive layout structure.
+          </p>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Card 1 -->
+          <article class="group flex flex-col justify-between rounded-2xl bg-white border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="overflow-hidden bg-slate-100 border-b border-slate-200/70">
+                <img
+                  src="https://placehold.co/640x400/e0e7ff/3730a3?text=PulseBoard+Analytics"
+                  alt="PulseBoard Analytics dashboard preview"
+                  onerror="this.onerror=null;this.src='https://placehold.co/640x400/e2e8f0/1e293b?text=Project+1';"
+                  class="w-full h-48 object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                />
+              </div>
+              <div class="p-6">
+                <div class="flex flex-wrap gap-2 mb-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">UI Design</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Web App</span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">
+                  PulseBoard
+                </h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  A lightweight metric workspace that helps small product teams track weekly milestones without clutter or noisy charts.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-2">
+              <button
+                type="button"
+                data-project="PulseBoard"
+                class="project-detail-btn inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700 py-1.5 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500"
+              >
+                <span>View case summary</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="group flex flex-col justify-between rounded-2xl bg-white border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+            <div>
+              <div class="overflow-hidden bg-slate-100 border-b border-slate-200/70">
+                <img
+                  src="https://placehold.co/640x400/dcfce7/166534?text=TrailNotes+Journal"
+                  alt="TrailNotes Journal interface preview"
+                  onerror="this.onerror=null;this.src='https://placehold.co/640x400/e2e8f0/1e293b?text=Project+2';"
+                  class="w-full h-48 object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                />
+              </div>
+              <div class="p-6">
+                <div class="flex flex-wrap gap-2 mb-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">HTML / CSS</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Mobile-First</span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">
+                  TrailNotes
+                </h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  An offline-friendly field journal built for hikers and photographers to log routes, elevation notes, and quick sketches.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-2">
+              <button
+                type="button"
+                data-project="TrailNotes"
+                class="project-detail-btn inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700 py-1.5 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500"
+              >
+                <span>View case summary</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="group flex flex-col justify-between rounded-2xl bg-white border border-slate-200/90 overflow-hidden shadow-sm hover:shadow-md transition-shadow md:col-span-2 lg:col-span-1">
+            <div>
+              <div class="overflow-hidden bg-slate-100 border-b border-slate-200/70">
+                <img
+                  src="https://placehold.co/640x400/fef3c7/92400e?text=Studio+Type+Scale"
+                  alt="Studio Type Scale typography tool preview"
+                  onerror="this.onerror=null;this.src='https://placehold.co/640x400/e2e8f0/1e293b?text=Project+3';"
+                  class="w-full h-48 object-cover group-hover:scale-[1.02] transition-transform duration-300"
+                />
+              </div>
+              <div class="p-6">
+                <div class="flex flex-wrap gap-2 mb-3">
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">JavaScript</span>
+                  <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-medium">Design System</span>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 group-hover:text-brand-600 transition-colors">
+                  TypeScale Studio
+                </h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+                  A browser-based typography playground for previewing modular font ratios, line heights, and readable contrast pairings.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-6 pt-2">
+              <button
+                type="button"
+                data-project="TypeScale Studio"
+                class="project-detail-btn inline-flex items-center gap-1.5 text-sm font-semibold text-brand-600 hover:text-brand-700 py-1.5 rounded-lg focus:outline-none focus:ring-2 focus:ring-brand-500"
+              >
+                <span>View case summary</span>
+                <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Inline Case Summary Banner (replaces browser alert()) -->
+        <div id="project-summary-box" class="hidden mt-8 p-5 rounded-2xl bg-brand-50 border border-brand-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <p id="project-summary-title" class="font-bold text-slate-900 text-base"></p>
+            <p id="project-summary-text" class="text-sm text-slate-700 mt-1"></p>
+          </div>
+          <button
+            id="close-summary-btn"
+            type="button"
+            class="self-start sm:self-center shrink-0 px-4 py-2 rounded-xl bg-white border border-brand-200 text-xs font-semibold text-brand-700 hover:bg-brand-100 transition-colors"
+          >
+            Dismiss
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section id="contact" class="py-16 sm:py-24 bg-white border-t border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
+          <!-- Left Column: Contact Info -->
+          <div class="lg:col-span-5">
+            <p class="text-sm font-semibold uppercase tracking-wider text-brand-600">
+              Contact
+            </p>
+            <h2 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-slate-900">
+              Start a conversation
+            </h2>
+            <p class="mt-3 text-slate-600 text-base leading-relaxed">
+              Have a project in mind, a question about my work, or just want to say hello? Fill out the form and I’ll get back to you within a couple of business days.
+            </p>
+
+            <div class="mt-8 space-y-4 text-sm text-slate-600">
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <div class="font-semibold text-slate-900">Email</div>
+                <div class="mt-0.5">hello@ashrivera.example</div>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+                <div class="font-semibold text-slate-900">Location</div>
+                <div class="mt-0.5">Pacific Time (Remote-friendly worldwide)</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Contact Form -->
+          <div class="lg:col-span-7">
+            <div class="p-6 sm:p-8 rounded-2xl bg-slate-50 border border-slate-200/90 shadow-sm">
+              <form id="contact-form" novalidate class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="name" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                      Your Name
+                    </label>
+                    <input
+                      id="name"
+                      name="name"
+                      type="text"
+                      required
+                      placeholder="Jordan Taylor"
+                      class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="email" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                      Email Address
+                    </label>
+                    <input
+                      id="email"
+                      name="email"
+                      type="email"
+                      required
+                      placeholder="jordan@example.com"
+                      class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="message" class="block text-sm font-semibold text-slate-800 mb-1.5">
+                    Message
+                  </label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Tell me a little about what you're building..."
+                    class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 placeholder-slate-400 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-brand-500"
+                  ></textarea>
+                </div>
+
+                <!-- Dynamic Feedback Message Box -->
+                <div
+                  id="form-feedback"
+                  role="status"
+                  aria-live="polite"
+                  class="hidden p-4 rounded-xl text-sm font-medium"
+                ></div>
+
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3.5 rounded-xl bg-brand-600 text-white font-semibold text-sm hover:bg-brand-700 transition-colors shadow-sm focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2"
+                >
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <p class="text-center sm:text-left">
+        © <span id="current-year">2026</span> Ashley Rivera. All rights reserved.
+      </p>
+      <div class="flex items-center gap-6">
+        <a href="#top" class="hover:text-white transition-colors">Back to top</a>
+        <a href="#about" class="hover:text-white transition-colors">About</a>
+        <a href="#projects" class="hover:text-white transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Safely set the current year in the footer
+      try {
+        const yearEl = document.getElementById('current-year');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+      } catch (err) {
+        console.error('Failed to update footer year:', err);
+      }
+
+      // Mobile navigation menu toggle logic
+      try {
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const openIcon = document.getElementById('menu-icon-open');
+        const closeIcon = document.getElementById('menu-icon-close');
+        const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        if (menuBtn && mobileMenu && openIcon && closeIcon) {
+          const setMenuState = (isOpen) => {
+            menuBtn.setAttribute('aria-expanded', String(isOpen));
+            mobileMenu.classList.toggle('hidden', !isOpen);
+            openIcon.classList.toggle('hidden', isOpen);
+            closeIcon.classList.toggle('hidden', !isOpen);
+          };
+
+          menuBtn.addEventListener('click', () => {
+            const currentlyExpanded = menuBtn.getAttribute('aria-expanded') === 'true';
+            setMenuState(!currentlyExpanded);
+          });
+
+          // Close mobile menu when a link is tapped
+          mobileLinks.forEach((link) => {
+            link.addEventListener('click', () => setMenuState(false));
+          });
+        }
+      } catch (err) {
+        console.error('Mobile menu initialization error:', err);
+      }
+
+      // Project summary card interaction (no alert() used)
+      try {
+        const projectSummaries = {
+          'PulseBoard': 'Designed a clean weekly reporting layout that cut dashboard scan time in half for distributed product teams.',
+          'TrailNotes': 'Built responsive note cards and lightweight forms tailored for quick one-handed use on mobile devices.',
+          'TypeScale Studio': 'Created an interactive typographic ratio previewer to help designers test readable heading and body pairings.'
+        };
+
+        const summaryBox = document.getElementById('project-summary-box');
+        const summaryTitle = document.getElementById('project-summary-title');
+        const summaryText = document.getElementById('project-summary-text');
+        const closeSummaryBtn = document.getElementById('close-summary-btn');
+        const detailButtons = document.querySelectorAll('.project-detail-btn');
+
+        detailButtons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const projectName = btn.getAttribute('data-project') || 'Project';
+            const details = projectSummaries[projectName] || 'Case study details available upon request.';
+
+            if (summaryBox && summaryTitle && summaryText) {
+              summaryTitle.textContent = projectName + ' — Case Summary';
+              summaryText.textContent = details;
+              summaryBox.classList.remove('hidden');
+              summaryBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+          });
+        });
+
+        if (closeSummaryBtn && summaryBox) {
+          closeSummaryBtn.addEventListener('click', () => {
+            summaryBox.classList.add('hidden');
+          });
+        }
+      } catch (err) {
+        console.error('Project summary handler error:', err);
+      }
+
+      // Contact form validation and feedback message logic
+      try {
+        const form = document.getElementById('contact-form');
+        const nameInput = document.getElementById('name');
+        const emailInput = document.getElementById('email');
+        const messageInput = document.getElementById('message');
+        const feedbackEl = document.getElementById('form-feedback');
+
+        const showFeedback = (type, text) => {
+          if (!feedbackEl) return;
+          feedbackEl.classList.remove(
+            'hidden',
+            'bg-emerald-50',
+            'text-emerald-800',
+            'border',
+            'border-emerald-200',
+            'bg-rose-50',
+            'text-rose-800',
+            'border-rose-200'
+          );
+
+          if (type === 'success') {
+            feedbackEl.classList.add('bg-emerald-50', 'text-emerald-800', 'border', 'border-emerald-200');
+          } else {
+            feedbackEl.classList.add('bg-rose-50', 'text-rose-800', 'border', 'border-rose-200');
+          }
+
+          feedbackEl.textContent = text;
+        };
+
+        if (form && nameInput && emailInput && messageInput) {
+          form.addEventListener('submit', (event) => {
+            event.preventDefault();
+
+            const nameVal = nameInput.value.trim();
+            const emailVal = emailInput.value.trim();
+            const messageVal = messageInput.value.trim();
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!nameVal) {
+              showFeedback('error', 'Please enter your name before sending.');
+              nameInput.focus();
+              return;
+            }
+
+            if (!emailVal || !emailPattern.test(emailVal)) {
+              showFeedback('error', 'Please enter a valid email address.');
+              emailInput.focus();
+              return;
+            }
+
+            if (!messageVal) {
+              showFeedback('error', 'Please write a short message so I know how I can help.');
+              messageInput.focus();
+              return;
+            }
+
+            // Show confirmation message and reset fields
+            showFeedback(
+              'success',
+              `Thanks, ${nameVal}! Your message has been received and I’ll reply to ${emailVal} soon.`
+            );
+            form.reset();
+          });
+        }
+      } catch (err) {
+        console.error('Contact form handler error:', err);
+      }
+    })();
+  </script>
+</body>
+</html>
